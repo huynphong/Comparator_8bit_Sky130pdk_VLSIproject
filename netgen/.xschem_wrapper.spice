@@ -1,0 +1,2 @@
+.include /usr/local/share/pdk/sky130A/libs.ref/sky130_fd_sc_hd/spice/sky130_fd_sc_hd.spice
+.include /home/me/Project/comparator_8bit/xschem/COM_4bit.spice

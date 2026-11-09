@@ -1,0 +1,13 @@
+** sch_path: /home/me/Project/comparator_8bit/xschem/FA_1bit.sch
+.subckt FA_1bit A SUM B CIN VDD COUT GND
+*.PININFO A:I B:I CIN:I VDD:I GND:I COUT:O SUM:O
+x1 A B GND GND VDD VDD T1 sky130_fd_sc_hd__nand2_1
+x2 A T1 GND GND VDD VDD net1 sky130_fd_sc_hd__nand2_1
+x3 T1 B GND GND VDD VDD net2 sky130_fd_sc_hd__nand2_1
+x4 net1 net2 GND GND VDD VDD net3 sky130_fd_sc_hd__nand2_1
+x5 net3 CIN GND GND VDD VDD T2 sky130_fd_sc_hd__nand2_1
+x6 net3 T2 GND GND VDD VDD net4 sky130_fd_sc_hd__nand2_1
+x7 T2 CIN GND GND VDD VDD net5 sky130_fd_sc_hd__nand2_1
+x8 net4 net5 GND GND VDD VDD SUM sky130_fd_sc_hd__nand2_1
+x9 T1 T2 GND GND VDD VDD COUT sky130_fd_sc_hd__nand2_1
+.ends

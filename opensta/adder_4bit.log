@@ -1,0 +1,15 @@
+OpenSTA 3.1.0 1eb2e9b11d Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Error 340: adder_4bit.tcl line 1, cannot open 'adder_4bit.tcl'.
+[?2004h% quit[C[C[K
+[?2004l[?2004h% q
+[?2004linvalid command name "q"
+while evaluating q
+[?2004h% 
+[?2004l[?2004h% 
+[?2004l[?2004h% 
+[?2004l[?2004h% 
