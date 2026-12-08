@@ -1,0 +1,37 @@
+** sch_path: /home/me/Project/Com_8bit/xschem/COM8.sch
+.subckt COM8 A[7] A[6] A[5] A[4] A[3] A[2] A[1] A[0] B[7] B[6] B[5] B[4] B[3] B[2] B[1] B[0] EQ LT GT VDD GND
+*.PININFO A[7:0]:I B[7:0]:I EQ:O LT:O GT:O VDD:I GND:I
+x2 A[0] B[0] GND GND VDD VDD V00 sky130_fd_sc_hd__and2b_1
+x1 A[0] B[0] GND GND VDD VDD T00 sky130_fd_sc_hd__xnor2_1
+x3 A[1] B[1] GND GND VDD VDD V01 sky130_fd_sc_hd__and2b_1
+x4 A[1] B[1] GND GND VDD VDD T01 sky130_fd_sc_hd__xnor2_1
+x5 A[2] B[2] GND GND VDD VDD V02 sky130_fd_sc_hd__and2b_1
+x6 A[2] B[2] GND GND VDD VDD T02 sky130_fd_sc_hd__xnor2_1
+x7 A[3] B[3] GND GND VDD VDD V03 sky130_fd_sc_hd__and2b_1
+x8 A[3] B[3] GND GND VDD VDD T03 sky130_fd_sc_hd__xnor2_1
+x9 A[4] B[4] GND GND VDD VDD V04 sky130_fd_sc_hd__and2b_1
+x10 A[4] B[4] GND GND VDD VDD T04 sky130_fd_sc_hd__xnor2_1
+x11 A[5] B[5] GND GND VDD VDD V05 sky130_fd_sc_hd__and2b_1
+x12 A[5] B[5] GND GND VDD VDD T05 sky130_fd_sc_hd__xnor2_1
+x13 A[6] B[6] GND GND VDD VDD V06 sky130_fd_sc_hd__and2b_1
+x14 A[6] B[6] GND GND VDD VDD T06 sky130_fd_sc_hd__xnor2_1
+x15 B[7] A[7] GND GND VDD VDD V07 sky130_fd_sc_hd__and2b_1
+x16 A[7] B[7] GND GND VDD VDD T07 sky130_fd_sc_hd__xnor2_2
+x17 V06 T07 V07 GND GND VDD VDD T17 sky130_fd_sc_hd__a21oi_1
+x18 T07 T06 GND GND VDD VDD T18 sky130_fd_sc_hd__nand2_1
+x19 V04 T05 V05 GND GND VDD VDD T15 sky130_fd_sc_hd__a21oi_1
+x20 T05 T04 GND GND VDD VDD T16 sky130_fd_sc_hd__nand2_1
+x21 V02 T03 V03 GND GND VDD VDD T13 sky130_fd_sc_hd__a21oi_1
+x22 T03 T02 GND GND VDD VDD T14 sky130_fd_sc_hd__nand2_1
+x23 V00 T01 V01 GND GND VDD VDD T11 sky130_fd_sc_hd__a21oi_1
+x24 T01 T00 GND GND VDD VDD T12 sky130_fd_sc_hd__nand2_1
+x25 T18 T16 GND GND VDD VDD T3 sky130_fd_sc_hd__nor2_2
+x26 T14 T12 GND GND VDD VDD T1 sky130_fd_sc_hd__nor2_1
+x27 T15 T18 T17 GND GND VDD VDD T2 sky130_fd_sc_hd__o21ai_1
+x28 T11 T14 T13 GND GND VDD VDD T0 sky130_fd_sc_hd__o21ai_1
+x29 T3 T1 GND GND VDD VDD EQ_N sky130_fd_sc_hd__nand2_1
+x30 T0 T3 T2 GND GND VDD VDD LT_N sky130_fd_sc_hd__a21oi_2
+x31 LT_N EQ_N GND GND VDD VDD GT sky130_fd_sc_hd__and2_2
+x32 LT_N GND GND VDD VDD LT sky130_fd_sc_hd__inv_2
+x33 EQ_N GND GND VDD VDD EQ sky130_fd_sc_hd__inv_2
+.ends

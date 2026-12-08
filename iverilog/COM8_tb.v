@@ -1,37 +1,36 @@
 `timescale 1ns / 1ps
 
-module COM_4bit_tb();
+module COM8_tb();
 
-reg  [3:0] A;
-reg  [3:0] B;
-reg        CIN;
-wire       GT;
-wire       EQ;
-wire       LT;
+reg signed [7:0] A;
+reg signed [7:0] B;
+wire             GT;
+wire             EQ;
+wire             LT;
 
-reg        exp_gt, exp_eq, exp_lt;
-integer    i, j;
-integer    errors;
+reg              exp_gt, exp_eq, exp_lt;
+integer          i, j;
+integer          errors;
 
-COM_4bit
+COM8
 x1 (
- .A( A ),
- .B( B ),
- .CIN( CIN ),
- .GT( GT ),
- .EQ( EQ ),
- .LT( LT )
+  .A   ( A    ),
+  .B   ( B    ),
+  .VDD ( 1'b1 ),
+  .GND ( 1'b0 ),
+  .GT  ( GT   ),
+  .EQ  ( EQ   ),
+  .LT  ( LT   )
 );
 
 initial begin
-  $dumpfile("COM_4bit.vcd");
-  $dumpvars(0, COM_4bit_tb);
+  $dumpfile("COM8.vcd");
+  $dumpvars(0, COM8_tb);
 
   errors = 0;
-  CIN    = 1'b1;          // bắt buộc = 1 để mạch tính B - A
 
-  for (i = 0; i < 16; i = i + 1) begin
-    for (j = 0; j < 16; j = j + 1) begin
+  for (i = -128; i <= 127; i = i + 1) begin
+    for (j = -128; j <= 127; j = j + 1) begin
       A = i;
       B = j;
       #10;                // chờ mạch ổn định
@@ -50,7 +49,7 @@ initial begin
   end
 
   if (errors == 0)
-    $display("TEST PASSED: All 256 cases successful!");
+    $display("TEST PASSED: All 65536 signed cases successful!");
   else
     $display("TEST FAILED: %0d errors", errors);
 

@@ -26,7 +26,7 @@ fi
 LOG=iverilog.log
 
 echo Simulating $TB with standard cells $STDCELL from $PDK pdk ...
-iverilog -o $VVP -g2012 \
+iverilog -DFUNCTIONAL -DUNIT_DELAY=#1 -o $VVP -g2012 \
     -y ../xschem/ \
     $PDK_ROOT/$PDK/libs.ref/$STDCELL/verilog/primitives.v \
     $PDK_ROOT/$PDK/libs.ref/$STDCELL/verilog/$STDCELL.v \
