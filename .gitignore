@@ -1,9 +1,6 @@
-# Bo qua cac file song mo phong nang va file tam
 *.raw
 *.vcd
 *.vvp
-*.log
-*.out
 *.ext
 *.sim
 *.nodes
